@@ -63,7 +63,7 @@
 
 ## 4. Demostración Visual
 
-> *Reemplaza los marcadores de posición con las capturas obtenidas desde el emulador AVD o dispositivo físico.*
+> Capturas de la aplicación en ejecución.
 
 | Pantalla | Descripción | Captura de Pantalla |
 | :--- | :--- | :--- |
@@ -71,7 +71,7 @@
 | **Menú del Estudiante** | Catálogo en tiempo real (`MenuActivity`) con filtros por categoría, estado de disponibilidad, tiempo estimado y banner de seguimiento. | ![Menú del Estudiante](screenshots/02_menu_estudiante.png) |
 | **Carrito con Validación GPS** | Resumen de productos (`CarritoActivity`), campo de nombre/control y validación de distancia `< 3.0 km` con `GeofencingHelper`. | ![Carrito con Validación GPS](screenshots/03_carrito_gps.png) |
 | **Panel de Cocina** | Listado de órdenes activas (`CocinaActivity`) con cambio de estatus y botones CRUD de platillos (`AgregarPlatilloActivity`). | ![Panel de Cocina](screenshots/04_panel_cocina.png) |
-| **Notificación de Pedido Listo** | Notificación en vivo generada por `FastEatMessagingService` indicando que el pedido está listo para recoger en caja. | ![Notificación de Pedido Listo](screenshots/05_notificacion_listo.png) |
+| **Notificación de Pedido Listo** | Notificación en vivo generada por `FastEatMessagingService` indicando que el pedido está listo para recoger en caja. | ![Notificación de Pedido Listo](screenshots/05_notificacion_pedido_listo.png) |
 
 ---
 
