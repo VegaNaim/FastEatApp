@@ -67,11 +67,11 @@
 
 | Pantalla | Descripción | Captura de Pantalla |
 | :--- | :--- | :--- |
-| **Inicio / Selector de Rol** | Pantalla principal (`MainActivity`) con acceso directo para Estudiante y acceso con clave para Cafetería. | `![Inicio - Selector de Rol](docs/screenshots/01_inicio_selector_rol.png)` |
-| **Menú del Estudiante** | Catálogo en tiempo real (`MenuActivity`) con filtros por categoría, estado de disponibilidad, tiempo estimado y banner de seguimiento. | `![Menú del Estudiante](docs/screenshots/02_menu_estudiante.png)` |
-| **Carrito con Validación GPS** | Resumen de productos (`CarritoActivity`), campo de nombre/control y validación de distancia `< 3.0 km` con `GeofencingHelper`. | `![Carrito con Validación GPS](docs/screenshots/03_carrito_gps.png)` |
-| **Panel de Cocina** | Listado de órdenes activas (`CocinaActivity`) con cambio de estatus y botones CRUD de platillos (`AgregarPlatilloActivity`). | `![Panel de Cocina](docs/screenshots/04_panel_cocina.png)` |
-| **Notificación de Pedido Listo** | Notificación en vivo generada por `FastEatMessagingService` indicando que el pedido está listo para recoger en caja. | `![Notificación de Pedido Listo](docs/screenshots/05_notificacion_listo.png)` |
+| **Inicio / Selector de Rol** | Pantalla principal (`MainActivity`) con acceso directo para Estudiante y acceso con clave para Cafetería. | ![Inicio - Selector de Rol](screenshots/01_inicio_selector_rol.png) |
+| **Menú del Estudiante** | Catálogo en tiempo real (`MenuActivity`) con filtros por categoría, estado de disponibilidad, tiempo estimado y banner de seguimiento. | ![Menú del Estudiante](screenshots/02_menu_estudiante.png) |
+| **Carrito con Validación GPS** | Resumen de productos (`CarritoActivity`), campo de nombre/control y validación de distancia `< 3.0 km` con `GeofencingHelper`. | ![Carrito con Validación GPS](screenshots/03_carrito_gps.png) |
+| **Panel de Cocina** | Listado de órdenes activas (`CocinaActivity`) con cambio de estatus y botones CRUD de platillos (`AgregarPlatilloActivity`). | ![Panel de Cocina](screenshots/04_panel_cocina.png) |
+| **Notificación de Pedido Listo** | Notificación en vivo generada por `FastEatMessagingService` indicando que el pedido está listo para recoger en caja. | ![Notificación de Pedido Listo](screenshots/05_notificacion_listo.png) |
 
 ---
 
