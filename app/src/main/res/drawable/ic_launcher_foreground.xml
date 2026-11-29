@@ -1,0 +1,77 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+  <group android:scaleX="0.8"
+      android:scaleY="0.8"
+      android:translateX="51.2"
+      android:translateY="51.2">
+
+      <group
+          android:pivotX="256"
+          android:pivotY="256"
+          android:scaleX="0.72"
+          android:scaleY="0.72">
+
+          <!-- Fondo de Círculo Naranja Vibrante (#FF6600) -->
+          <path
+              android:fillColor="#FF6600"
+              android:pathData="M256,256m-240,0a240,240 0,1 1,480 0a240,240 0,1 1,-480 0" />
+
+          <!-- Pan Superior -->
+          <path
+              android:fillColor="#FFFFFF"
+              android:pathData="M160,224 C160,168 200,144 256,144 C312,144 352,168 352,224 Z" />
+
+          <!-- Semillas de Sésamo -->
+          <path
+              android:fillColor="#FF6600"
+              android:pathData="M210,180 A6,6 0,1 1,198 180 A6,6 0,1 1,210 180 Z" />
+          <path
+              android:fillColor="#FF6600"
+              android:pathData="M262,170 A6,6 0,1 1,250 170 A6,6 0,1 1,262 170 Z" />
+          <path
+              android:fillColor="#FF6600"
+              android:pathData="M314,188 A6,6 0,1 1,302 188 A6,6 0,1 1,314 188 Z" />
+
+          <!-- Queso Derretido -->
+          <path
+              android:fillColor="#FFFFFF"
+              android:pathData="M152,240 H360 V252 Q360,256 356,256 H156 Q152,256 152,252 Z" />
+          <path
+              android:fillColor="#FFFFFF"
+              android:pathData="M230,252 L256,276 L282,252 Z" />
+
+          <!-- Carne / Patty -->
+          <path
+              android:fillColor="#0F172A"
+              android:pathData="M160,268 C160,260 170,264 256,264 C342,264 352,260 352,268 C352,284 342,284 256,284 C170,284 160,284 160,268 Z" />
+
+          <!-- Pan Inferior -->
+          <path
+              android:fillColor="#FFFFFF"
+              android:pathData="M168,296 H344 C344,324 316,336 256,336 C196,336 168,324 168,296 Z" />
+
+          <!-- Líneas de velocidad (Izquierda) -->
+          <path
+              android:fillColor="#FFFFFF"
+              android:pathData="M96,192 H136 V204 H96 Z" />
+          <path
+              android:fillColor="#FFFFFF"
+              android:pathData="M76,240 H126 V252 H76 Z" />
+          <path
+              android:fillColor="#FFFFFF"
+              android:pathData="M90,288 H140 V300 H90 Z" />
+
+          <!-- Tenedor Veloz (Derecha) -->
+          <path
+              android:fillColor="#FFFFFF"
+              android:pathData="M380,240 H392 V320 H380 Z" />
+          <path
+              android:fillColor="#FFFFFF"
+              android:pathData="M364,188 V224 C364,236 408,236 408,224 V188 H400 V212 H392 V188 H384 V212 H376 V188 Z" />
+
+      </group>
+  </group>
+</vector>

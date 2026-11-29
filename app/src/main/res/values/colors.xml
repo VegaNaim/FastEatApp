@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_primario">#FF6600</color>
+    <color name="color_fondo_pantalla">#F5F7FA</color>
+    <color name="color_fondo_tarjeta">#FFFFFF</color>
+    <color name="color_texto_principal">#0F172A</color>
+    <color name="color_texto_secundario">#64748B</color>
+    <color name="color_boton_secundario">#0F172A</color>
+    <color name="color_texto_boton_secundario">#FFFFFF</color>
+    <color name="color_fondo_gps">#EFF6FF</color>
+    <color name="color_texto_gps">#1D4ED8</color>
+    <color name="color_fondo_aviso">#0F172A</color>
+    <color name="color_texto_aviso">#FFFFFF</color>
+</resources>

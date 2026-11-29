@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/color_fondo_pantalla"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageButton
+            android:id="@+id/btnRegresarMenu"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:src="@drawable/ic_back_chevron"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="@color/color_texto_principal"
+            android:contentDescription="Regresar" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:paddingEnd="42dp"
+            android:text="Menú de Cafetería"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/color_texto_principal" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Toca un platillo para desplegar sus ingredientes"
+        android:textSize="14sp"
+        android:textColor="@color/color_texto_secundario"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Banner discreto de modo sin conexión (BroadcastReceiver) -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardAvisoOffline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginBottom="10dp"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="2dp"
+        app:cardBackgroundColor="#B45309">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:text="Sin conexión a internet • Navegando con caché local de Firestore"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </androidx.cardview.widget.CardView>
+
+    <!-- Filtros rápidos por categoría -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginBottom="10dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCatTodos"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Todos"
+                android:textSize="12sp"
+                android:textAllCaps="false"
+                app:cornerRadius="20dp"
+                android:layout_marginEnd="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCatDesayunos"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Desayunos"
+                android:textSize="12sp"
+                android:textAllCaps="false"
+                app:cornerRadius="20dp"
+                android:layout_marginEnd="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCatComidas"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Comidas"
+                android:textSize="12sp"
+                android:textAllCaps="false"
+                app:cornerRadius="20dp"
+                android:layout_marginEnd="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCatBebidas"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="Bebidas"
+                android:textSize="12sp"
+                android:textAllCaps="false"
+                app:cornerRadius="20dp" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardEstadoOrden"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginBottom="12dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@color/color_boton_secundario">
+
+        <TextView
+            android:id="@+id/tvEstadoOrdenActual"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="14dp"
+            android:text="Pedido activo: RECIBIDO"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </androidx.cardview.widget.CardView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:scrollbars="vertical"
+        android:scrollbarThumbVertical="@drawable/scrollbar_naranja"
+        android:fadeScrollbars="false"
+        android:id="@+id/rvMenu"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnIrAlCarrito"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Ver Carrito (0 productos) - $0.00"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_texto_boton_secundario"
+        app:cornerRadius="12dp"
+        android:backgroundTint="@color/color_boton_secundario"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

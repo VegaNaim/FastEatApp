@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/color_fondo_pantalla"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+
+        <ImageButton
+            android:id="@+id/btnRegresarCarrito"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:src="@drawable/ic_back_chevron"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="@color/color_texto_principal"
+            android:contentDescription="Regresar" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:paddingEnd="42dp"
+            android:text="Tu Pedido"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/color_texto_principal" />
+    </LinearLayout>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="3dp"
+        app:cardBackgroundColor="@color/color_fondo_tarjeta">
+
+        <ScrollView
+
+            android:scrollbars="vertical"
+            android:scrollbarThumbVertical="@drawable/scrollbar_naranja"
+            android:fadeScrollbars="false"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="14dp">
+
+            <LinearLayout
+                android:id="@+id/llListaItemsCarrito"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvResumenCarrito"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Cargando productos..."
+                    android:textSize="15sp"
+                    android:textColor="@color/color_texto_principal" />
+            </LinearLayout>
+        </ScrollView>
+    </androidx.cardview.widget.CardView>
+
+    <EditText
+        android:id="@+id/etNombreEstudiante"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:hint="Tu nombre o N. De Control"
+        android:textSize="14sp"
+        android:textColor="@color/color_texto_principal"
+        android:textColorHint="@color/color_texto_secundario"
+        android:inputType="textCapWords"
+        android:singleLine="true"
+        android:scrollHorizontally="true"
+        android:ellipsize="none"
+        android:background="@color/color_fondo_tarjeta"
+        android:padding="12dp" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        app:cardCornerRadius="10dp"
+        app:cardBackgroundColor="@color/color_fondo_gps">
+
+        <TextView
+            android:id="@+id/tvEstadoGps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:text="Verificando cercanía al campus (menos de 3 km)"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="@color/color_texto_gps" />
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/tvTotalCarrito"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total a Pagar: $0.00"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_texto_principal"
+        android:gravity="end"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnConfirmarOrden"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Confirmar y Enviar a Cocina"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        app:cornerRadius="12dp"
+        android:backgroundTint="#16A34A" />
+
+</LinearLayout>

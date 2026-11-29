@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Ignorar carpetas duplicadas dentro de app/ (se conserva la carpeta raíz apk/)
+app/debug/
+app/release/
+
+# Ignorar claves de Firebase en repositorio público
+app/google-services.json

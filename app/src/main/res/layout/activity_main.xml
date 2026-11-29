@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/color_fondo_pantalla">
+
+    <ImageView
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:src="@drawable/ic_fasteat_logo"
+        android:contentDescription="Logo FastEat"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FastEat"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_primario"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pedidos Anticipados para Cafetería ITQ"
+        android:textSize="16sp"
+        android:textColor="@color/color_texto_secundario"
+        android:gravity="center"
+        android:layout_marginBottom="40dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRolEstudiante"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Soy Estudiante (Ver Menú y Ordenar)"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        app:cornerRadius="12dp"
+        android:backgroundTint="@color/color_primario"
+        android:layout_marginBottom="16dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRolCafeteria"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Personal de Cafetería (Panel de Cocina)"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_texto_boton_secundario"
+        app:cornerRadius="12dp"
+        android:backgroundTint="@color/color_boton_secundario" />
+
+</LinearLayout>

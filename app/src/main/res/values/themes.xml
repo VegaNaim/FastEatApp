@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.FastEatApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_primario</item>
+        <item name="colorControlActivated">@color/color_primario</item>
+        <item name="android:colorEdgeEffect">@color/color_primario</item>
+
+        <!-- Splash Screen: fondo claro de la app + ícono naranja -->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/color_fondo_pantalla</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@drawable/ic_fasteat_logo</item>
+        <item name="android:windowSplashScreenIconBackgroundColor" tools:targetApi="31">@android:color/transparent</item>
+
+        <!-- Barra superior (Wi-Fi / Hora): fondo claro e íconos negros -->
+        <item name="android:statusBarColor">@color/color_fondo_pantalla</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- Barra inferior (gestos o botones): fondo claro e íconos negros -->
+        <item name="android:navigationBarColor">@color/color_fondo_pantalla</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+    </style>
+
+    <style name="Theme.FastEatApp" parent="Base.Theme.FastEatApp" />
+</resources>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/color_fondo_pantalla"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageButton
+            android:id="@+id/btnRegresarCocina"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:src="@drawable/ic_back_chevron"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:tint="@color/color_texto_principal"
+            android:contentDescription="Regresar" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:paddingEnd="42dp"
+            android:text="Panel de Cocina"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/color_texto_principal" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Actualiza el estatus para notificar al estudiante"
+        android:textSize="14sp"
+        android:textColor="@color/color_texto_secundario"
+        android:layout_marginBottom="10dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnNuevoPlatillo"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Agregar Nuevo Platillo al Menú"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        app:cornerRadius="10dp"
+        android:backgroundTint="@color/color_primario"
+        android:layout_marginBottom="8dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEditarPlatillos"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Editar Platillos Existentes"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="@color/color_texto_boton_secundario"
+        app:cornerRadius="10dp"
+        android:backgroundTint="@color/color_boton_secundario"
+        android:layout_marginBottom="8dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnEliminarPlatillos"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Eliminar Platillo del Menú"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        app:cornerRadius="10dp"
+        android:backgroundTint="#DC2626"
+        android:layout_marginBottom="12dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:scrollbars="vertical"
+        android:scrollbarThumbVertical="@drawable/scrollbar_naranja"
+        android:fadeScrollbars="false"
+        android:id="@+id/rvOrdenesCocina"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>

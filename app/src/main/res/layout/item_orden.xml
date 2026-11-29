@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="@color/color_fondo_tarjeta">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvFolioOrden"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Orden #000000"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="@color/color_texto_principal" />
+
+            <TextView
+                android:id="@+id/tvEstatusOrden"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RECIBIDO"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@color/color_primario"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvDetalleProductosOrden"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• 1x Platillo"
+            android:textSize="14sp"
+            android:textColor="@color/color_texto_principal"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvTotalOrden"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: $0.00"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textColor="#16A34A"
+            android:layout_marginBottom="12dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAvanzarEstatus"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Pasar a: PREPARANDO"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/color_texto_boton_secundario"
+            app:cornerRadius="8dp"
+            android:backgroundTint="@color/color_boton_secundario" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
